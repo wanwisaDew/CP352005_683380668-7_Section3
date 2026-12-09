@@ -33,7 +33,7 @@ CP352005_683380668-7_Section3/
 
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **ASS01** | Assignment 1: Introduction to Network Topology | PDF / PKT | 🟡 Pending | [ดูงานในโฟลเดอร์](./ASSIGNMENTS/ASS01) |
+| **ASS01** | Assignment 1: Introduction to Network Topology | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](./ASSIGNMENTS/ASS01) |
 | **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](./ASSIGNMENTS/ASS02) |
 | **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
 
@@ -41,7 +41,7 @@ CP352005_683380668-7_Section3/
 
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](./LABORATORY/LAB01) |
+| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟢 Completed  | [ดูงานในโฟลเดอร์](./LABORATORY/Lab01) |
 | **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](./LABORATORY/LAB02) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
