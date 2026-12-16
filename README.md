@@ -42,7 +42,7 @@ CP352005_683380668-7_Section3/
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
 | **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟢 Completed  | [ดูงานในโฟลเดอร์](./LABORATORY/Lab01) |
-| **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](./LABORATORY/LAB02) |
+| **LAB02** | Lab 2: IP Addressing & Configuration | - | 🟡 In Progress | [ดูงานในโฟลเดอร์](./LABORATORY/LAB02) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 
