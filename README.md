@@ -35,7 +35,7 @@ CP352005_683380668-7_Section3/
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Assignment 1: Introduction to Network Topology | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](./ASSIGNMENTS/ASS01) |
 | **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](./ASSIGNMENTS/ASS02) |
-| **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
+| **ASS03** | Assignment 3: Switching & VLANs | PDF, PKT | 🟡 In Progress | [ดูงานในโฟลเดอร์](./ASSIGNMENTS/ASS03)|
 
 ### 2. งานปฏิบัติการ (Laboratory)
 
